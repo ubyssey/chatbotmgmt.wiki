@@ -1,5 +1,5 @@
 
-The Management API will provide RESTful endpoints to manage chat campaigns
+The Management API provides RESTful endpoints to manage chat campaigns
 
 ### Routes
 
