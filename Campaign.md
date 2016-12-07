@@ -1,0 +1,1 @@
+A campaign is a predefined conversation flow that is delivered to users. The conceptual structure of a campaign resembles that of a directed acyclic graph, where each node represents a message in the conversation. A message node can have multiple edges, each leading to another node, that represent preset responses to the message.
