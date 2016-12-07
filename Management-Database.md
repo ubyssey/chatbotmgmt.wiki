@@ -1,0 +1,1 @@
+Stores non-essential information related to the management app, such as user accounts, permissions, settings
