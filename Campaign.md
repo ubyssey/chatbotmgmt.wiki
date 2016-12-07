@@ -7,3 +7,7 @@ The menu is a special campaign that is always accessible to users by sending "Me
 ### OnboardingCampaign
 
 The onboarding campaign is the campaign that users interact with when they first sign up to use the chatbot. It asks them a series of questions about their content preferences and helps to demonstrate and explain how the service works.
+
+### Example
+
+![](https://cloud.githubusercontent.com/assets/2547035/20985164/1f000802-bc78-11e6-95d2-c09aaea9dea4.png)
