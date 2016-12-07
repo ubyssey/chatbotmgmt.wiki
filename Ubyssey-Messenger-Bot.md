@@ -1,4 +1,4 @@
-## Ubyssey Messenger Bot
+### Project Architecture
 
 ![](https://cloud.githubusercontent.com/assets/2547035/20957140/d37f1c44-bc02-11e6-8f04-7b6b5269a2da.png)
 
