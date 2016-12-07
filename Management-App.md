@@ -1,0 +1,1 @@
+The Management App uses the Management API to provide an interface for administrators to manage chat campaigns
