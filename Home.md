@@ -2,6 +2,10 @@
 
 ![](https://cloud.githubusercontent.com/assets/2547035/20957140/d37f1c44-bc02-11e6-8f04-7b6b5269a2da.png)
 
+#### Proposed Change to Architecture
+
+Rather than having the campaign database accessible by both the conversation API and the management API, the database will be accessible exclusively by the management API, and the conversation API will make requests to the management API periodically to retrieve campaigns.
+
 ### Components
 
 1. [Messenger App](https://github.com/ubyssey/chatbot/wiki/Messenger-App) (Web, iOS, Android, etc)
