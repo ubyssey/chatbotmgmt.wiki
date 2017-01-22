@@ -14,7 +14,9 @@ The obvious candidates, given the above considerations, and the language constra
 ## Node.js
 Node.js has been proven to scale to many thousands of concurrent connections, and has a large body of available open-source modules written around asynchronous I/O. As well, it has the Express framework, a proven base for running event loop-based HTTP servers.
 
-The most prominent disadvantage to this stack is the JavaScript language itself, and as this application will be exclusively server-side, there is no advantage to using JavaScript to support execution of server code on the client. JavaScript is a subtle language with a small standard library, requiring great discipline to program effectively for. Additionally, its weak IDE support precludes programs written in it from being easily refactored.
+The most prominent disadvantage to this stack is the JavaScript language itself, and as this application will be exclusively server-side, there is little advantage to using JavaScript to support execution of server code on the client; a notable exception to this is in (de)serialization libraries; the ability to run identical (de)serialization code on server and client would reduce the likelihood for putting bugs into production.
+
+JavaScript is a subtle language with a small standard library, requiring great discipline to program effectively for. Additionally, its weak IDE support precludes programs written in it from being easily refactored.
 
 ## Python
 Since Python 3.4, the standard library has included a module called `asyncio` for managing asynchronous I/O and running event loops. The library represents a set of primitives for programming asynchronously, and a pluggable interface for the underlying event loop management library, providing flexibility to change the event loop used in the future. There is currently [a Python interface](https://github.com/saghul/pyuv) for the `libuv` library that backs node.js, making the core of node.js's performance accessible in Python.
@@ -24,5 +26,7 @@ A disadvantage of Python is that it is not backed by the wealth of asynchronous 
 Python has proper IDE support in the form of [PyCharm](https://www.jetbrains.com/pycharm/) (free for students), providing an advantage over JavaScript in the form of developer support. Python also has more robust language features, notably including class-based inheritance, which is generally more approachable than JavaScript's prototypical inheritance.
 
 # Management API
+The Management API will expose simple REST endpoints over HTTP, and will be lower-traffic than the Conversation API, as it will not be necessarily involved in each conversation. As such, it does not have many special design considerations. It therefore makes sense to implement the Management API with either Django or node.js/express, whichever is preferred by the group.
 
 # Management Application
+The Management Application must be written in HTML/CSS/JavaScript as it will run in a web browser. In this case, it makes sense to stick with the existing tech stack used on client-side applications at the Ubyssey, React/SASS, for continuity between projects, and the stack's battle-tested nature.
