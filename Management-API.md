@@ -41,13 +41,13 @@ Delete campaign with given id
 
 ***
 
-**login** `POST /sessions`
+**login** `POST /session`
 
 Attempt to authenticate user
 
 ***
 
-**logout** `DELETE /sessions`
+**logout** `DELETE /session`
 
 Logout current user
 
